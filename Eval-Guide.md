@@ -48,3 +48,5 @@ The null coalescing operator `??` is a binary operator that returns its right-ha
 ### `bool devEnv` - True if in development environment
 
 ### `bool isClient` - True if the mod running on client
+
+Extra constants can be defined in `vars` in `config/kiwi-common.yaml`.
